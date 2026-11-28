@@ -10,8 +10,8 @@ jobs:
         with:
           targets: aarch64-apple-ios
       - run: cargo build --release --target aarch64-apple-ios
-      - run: mkdir -p artifact/block-esp && cp target/aarch64-apple-ios/release/libblock_esp.dylib artifact/block-esp/ && cp horizon-mod.toml artifact/block-esp/
+      - run: mkdir -p out/block-esp && cp target/aarch64-apple-ios/release/libblock_esp.dylib out/block-esp/ && cp horizon-mod.toml out/block-esp/
       - uses: actions/upload-artifact@v4
         with:
           name: block-esp-mod
-          path: artifact/
+          path: out/
