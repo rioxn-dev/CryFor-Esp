@@ -1,0 +1,5 @@
+[mod]
+id           = "block-esp"
+name         = "CryFor ESP"
+version      = "0.1.0"
+capabilities = ["render", "world"]
