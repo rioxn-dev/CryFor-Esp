@@ -1,4 +1,4 @@
-name: Build block-esp
+name: build block-esp
 on:
   workflow_dispatch:
 jobs:
